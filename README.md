@@ -1,24 +1,31 @@
-# DropLink
+<h1 align="center">DropLink</h1>
 
-在 iPhone 的「隔空投送」里选中电脑，把照片、视频和文件直接发到 Windows。手机无需安装应用，电脑可以留在后台接收。
+<p align="center">从 iPhone 直接隔空投送到 Windows。手机不用装 App，电脑可以在后台收文件。</p>
 
-**[下载 Windows x64 升级包](https://github.com/soberbw-hash/DropLink/releases/latest)** · [支持的网卡](docs/HARDWARE_COMPATIBILITY.md) · [恢复驱动](docs/DRIVER_RECOVERY.md)
+<p align="center"><a href="https://github.com/soberbw-hash/DropLink/releases/latest">下载升级包</a>　·　<a href="docs/HARDWARE_COMPATIBILITY.md">核对网卡</a>　·　<a href="docs/DRIVER_RECOVERY.md">恢复驱动</a></p>
 
-升级包适用于已有 `DropLink.exe` 和 `runtime` 文件夹的便携版。首次安装所需的完整无线运行包暂未公开提供。[分发说明](docs/LICENSES.md)
+## 先看你能不能用
 
-## 使用
+- **已经有便携版**：确认原目录内有 `DropLink.exe` 和 `runtime/`，再下载 Windows x64 升级包。
+- **第一次安装**：目前公开下载的只有升级包，不含完整无线运行环境，不能单独用它首次安装。[查看分发说明](docs/LICENSES.md)
+- **接收设备**：需要一张专用 USB 无线网卡，已验证 RTL8811CU（`0BDA:C811`）。电脑可用另一张网卡或有线网络上网。
 
-1. 双击 **DropLink.exe**。首次使用按向导配置专用 USB 网卡，已验证型号为 **RTL8811CU（0BDA:C811）**。这张卡用于接收，电脑可通过其他网卡或有线上网。
-2. 界面显示「等待接收」后，在 iPhone 上点 **分享 → 隔空投送 → 电脑名称**。
-3. 点 **打开文件夹** 查看收件。关闭窗口时选 **留在后台**，下次可直接投送。
+## 从手机发一张照片
 
-默认逐次确认。在自己的电脑上，可以在设置里开启 **自动接收** 和 **登录后在后台启动**。
+1. 打开 `DropLink.exe`，按向导配置接收网卡，等电脑显示「等待接收」。
+2. 在 iPhone 照片里选中图片，点 **分享 → 隔空投送 → 电脑名称**。
+3. 在电脑上确认接收，再点 **打开文件夹** 查看照片。
 
-![DropLink 等待接收界面](docs/images/receiver.png)
+<p align="center"><img src="docs/images/receiver.png" width="426" alt="DropLink 显示等待接收的电脑名称和收件目录"></p>
 
-## 升级
+默认每次都要确认。自己的电脑可在设置里打开「自动接收」和「登录后在后台启动」，关窗口时选「留在后台」。
 
-从托盘退出 DropLink，将升级 ZIP 中的内容解压到原 `DropLink.exe` 所在目录，允许替换同名文件，再用原快捷方式启动。原设置、接收记录和文件会保留。
+## 怎么更新
+
+先从托盘退出。把升级 ZIP 解压到原 `DropLink.exe` 所在目录，允许替换同名文件，用原快捷方式启动。原来的设置、接收记录和文件会保留。
+
+<details>
+<summary>开发环境、构建与测试</summary>
 
 ## 开发
 
@@ -31,3 +38,5 @@ dotnet run --project tests/EngineClientChecks
 ```
 
 [构建与打包](tools/portable/README.md) · [第三方许可](docs/LICENSES.md)
+
+</details>
