@@ -2,7 +2,7 @@
 
 从 iPhone 的「隔空投送」直接发照片、视频和文件给 Windows 电脑。手机不用另装应用，电脑端可以在托盘里等着收。
 
-[核对网卡](docs/HARDWARE_COMPATIBILITY.md) · [下载升级包](https://github.com/soberbw-hash/DropLink/releases/latest) · [恢复原厂驱动](docs/DRIVER_RECOVERY.md) · [构建便携版](tools/portable/README.md)
+[核对网卡](docs/HARDWARE_COMPATIBILITY.md) · [下载升级包](https://github.com/soberbw/DropLink/releases/latest) · [恢复原厂驱动](docs/DRIVER_RECOVERY.md) · [构建便携版](tools/portable/README.md)
 
 > **先别急着下载。** 公开的 v1.0.1 ZIP 是 **Windows x64 升级包**，不是全新安装包。只有手上已经有 `DropLink.exe` 和完整 `runtime/` 的用户，才适合直接覆盖升级。首次使用请先看 [运行环境和许可](docs/LICENSES.md)。
 
